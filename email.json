@@ -1,0 +1,32 @@
+{
+  "train": {
+    "email": [
+      "Please send me the latest sales report.",
+      "Your order has been shipped.",
+      "Meeting rescheduled to 3 PM tomorrow.",
+      "Your password has been successfully changed.",
+      "Invoice #567 has been paid successfully.",
+      "Your shipment tracking number is 12345."
+    ],
+    "category": [
+      "business",
+      "shipping",
+      "calendar",
+      "account",
+      "business",
+      "shipping"
+    ]
+  },
+  "test": {
+    "email": [
+      "Can you confirm the payment receipt?",
+      "Order #12345 has been delivered.",
+      "Let's schedule a team meeting for next week."
+    ],
+    "category": [
+      "business",
+      "shipping",
+      "calendar"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+jupyter
+ipykernel
+torch
+datasets
+scikit-learn
+transformers==4.38.0
+huggingface_hub
+gradio
+accelerate==0.27.2
